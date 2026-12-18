@@ -1,0 +1,4 @@
+Place your downloaded MySQL Connector/J .jar file in this folder.
+Example filename: mysql-connector-j-9.x.x.jar
+The JDBC driver is not bundled in this project; download it from:
+https://dev.mysql.com/downloads/connector/j/
